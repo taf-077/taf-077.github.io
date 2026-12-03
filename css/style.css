@@ -925,7 +925,7 @@ section { padding: 140px 5vw; scroll-margin-top: 40px; }
 
 .grupos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 80px; }
 .grupo { padding: 32px; }
-.grupo h4 {
+.grupo h3 {
   font-family: var(--mono);
   font-weight: 400;
   font-size: 0.75rem;
@@ -1306,4 +1306,17 @@ nav a.atual::after { width: 100%; }
 }
 @media (max-width: 600px) {
   .hora { display: none; }
+}
+
+/* Título que só leitores de tela "veem" (deixa a ordem h1 > h2 > h3 certinha) */
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
